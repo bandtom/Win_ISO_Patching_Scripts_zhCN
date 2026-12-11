@@ -12,10 +12,6 @@
 		<hash type="sha-1">1911829f332aa2031f7c85dcb274032f93799ed1</hash>
 		<url>https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/f57c2497-c6d8-4abe-8158-effa95e9c1ed/public/windows11.0-kb5134644-x64_1911829f332aa2031f7c85dcb274032f93799ed1.cab</url>
 	</file>
-	<file name="windows11.0-kb5135566-x64_3252a3d27b5f97cc344b68f79473bc2e82cac65d.msu">
-		<hash type="sha-1">3252a3d27b5f97cc344b68f79473bc2e82cac65d</hash>
-		<url>https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/bc04a60a-d5af-48ed-92e6-6b6192fa7869/public/windows11.0-kb5135566-x64_3252a3d27b5f97cc344b68f79473bc2e82cac65d.msu</url>
-	</file>
 	<file name="windows11.0-kb5135883-x64_61973dcacba9f336da15d14a9abe5c9b7233c91f.cab">
 		<hash type="sha-1">61973dcacba9f336da15d14a9abe5c9b7233c91f</hash>
 		<url>https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/63ad8b24-bf43-4323-a555-4fca17043a04/public/windows11.0-kb5135883-x64_61973dcacba9f336da15d14a9abe5c9b7233c91f.cab</url>
@@ -23,5 +19,13 @@
 	<file name="windows11.0-kb5137282-x64-ndp481_bbcebf76a7279994641423104869a95bfff81be6.msu">
 		<hash type="sha-1">bbcebf76a7279994641423104869a95bfff81be6</hash>
 		<url>https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/940be41d-b818-4d89-8567-4d27a94b54c4/public/windows11.0-kb5137282-x64-ndp481_bbcebf76a7279994641423104869a95bfff81be6.msu</url>
+	</file>
+	<file name="windows11.0-kb5143579-x64_16114f4c9d6d0654c57d06cad1034f866d0f7c0a.msu">
+		<hash type="sha-1">16114f4c9d6d0654c57d06cad1034f866d0f7c0a</hash>
+		<url>https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/33d79952-6bc7-40f8-b182-f3559b9f3718/public/windows11.0-kb5143579-x64_16114f4c9d6d0654c57d06cad1034f866d0f7c0a.msu</url>
+	</file>
+	<file name="windows11.0-kb5143580-x64_bb20f6fca5282bdfa7e60318a930a73da82e53e8.msu">
+		<hash type="sha-1">bb20f6fca5282bdfa7e60318a930a73da82e53e8</hash>
+		<url>https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/14a355fc-81e3-421e-8c24-4a900824512a/public/windows11.0-kb5143580-x64_bb20f6fca5282bdfa7e60318a930a73da82e53e8.msu</url>
 	</file>
 </metalink>
