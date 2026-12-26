@@ -11,7 +11,7 @@
 
 ###### Supported Windows Versions:
 
-|Name|Internal Version (Last Updated: December 21, 2026)|
+|Name|Internal Version (Last Updated: December 26, 2026)|
 |---|---|
 |**Windows 10 Enterprise LTSB 2016, Windows Server 2016**|**Build 14393.9784**|
 |**Windows 10 Enterprise LTSC 2019, Windows Server 2019**|**Build 17763.9625 (2024-6, Arm Version EOL)**|
